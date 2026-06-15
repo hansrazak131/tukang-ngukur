@@ -1,0 +1,45 @@
+{
+  "id": "/",
+  "name": "Tukang Ngukur — SurvAI",
+  "short_name": "SurvAI",
+  "description": "Aplikasi survei, pemetaan, kalkulator lapangan, dan AI assistant untuk surveyor profesional Indonesia.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#17365f",
+  "lang": "id",
+  "dir": "ltr",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Kalkulator Survei",
+      "short_name": "Kalkulator",
+      "description": "Buka kalkulator survei lapangan",
+      "url": "/",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "AI Assistant",
+      "short_name": "SurvAI",
+      "description": "Buka AI assistant surveyor",
+      "url": "/",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
